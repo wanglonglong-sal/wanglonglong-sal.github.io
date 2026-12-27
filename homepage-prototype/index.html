@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Longlong Wang — homepage design prototype.">
+  <meta name="color-scheme" content="light">
+  <title>Longlong Wang | Portfolio prototype</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Longlong Wang, home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Longlong Wang<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span>Menu</span><span aria-hidden="true" class="menu-icon"></span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="indicator"></span>INDEPENDENT PORTFOLIO</p>
+        <h1 id="hero-title">Longlong<br>Wang<span>.</span></h1>
+        <p class="hero-subtitle">Autonomous systems.<br>Data-driven engineering.</p>
+        <p class="hero-description">A space for selected work across data management, intelligent systems and robotics research. Project descriptions and evidence will be added in later iterations.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+          <a class="button text-button" href="#experience">View experience <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-index"><span>01 / PORTFOLIO OVERVIEW</span><span class="index-line"></span></div>
+      </div>
+      <figure class="hero-figure" aria-labelledby="loop-title loop-caption">
+        <div class="figure-header"><div><p class="figure-kicker">SYSTEMS THINKING / 01</p><h2 id="loop-title">Data-centric improvement loop</h2></div><span class="figure-badge">RESEARCH DIAGRAM</span></div>
+        <div class="research-figure-image">
+          <img src="assets/irp-governance-loop.webp" width="3200" height="1410" alt="Data-centric model improvement workflow: route driving data collection, raw evidence, clip lifecycle, semantic structuring, dataset governance, model training, downstream validation and validation evidence analysis, coordinated by a data-driven governance strategy.">
+        </div>
+        <figcaption id="loop-caption"><span><i aria-hidden="true"></i> IRP presentation / slide 5</span><a class="figure-full-link" href="assets/irp-governance-loop.webp" target="_blank" rel="noopener" aria-label="Open full-size data governance loop in a new tab">Full diagram &#8599;</a></figcaption>
+      </figure>
+    </section>
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow"><span class="indicator"></span>02 / SELECTED WORK</p><h2 id="work-title">Featured projects<span>.</span></h2></div><p>Two research-led projects.<br>More detailed case studies to follow.</p></div>
+        <div class="featured-grid">
+          <article class="feature-card primary-card" id="data-management" aria-labelledby="data-title">
+            <div class="card-top"><span class="project-number">01</span><span class="project-label"><span></span> FEATURED PROJECT</span></div>
+            <div class="project-visual data-visual real-visual">
+              <div class="asset-strip"><span>24-HOUR DATA PIPELINE</span><a href="assets/data-pipeline-monitor.webp" target="_blank" rel="noopener" aria-label="Open full-size Pipeline Monitor screenshot in a new tab">Full image &#8599;</a></div>
+              <img src="assets/data-pipeline-monitor.webp" width="1920" height="911" loading="lazy" alt="Project Pipeline Monitor screenshot from the IRP poster, showing collection, clip cutting, validation, refinement, semantic labelling and VLM review stages with pipeline counts from that snapshot.">
+            </div>
+            <div class="card-copy"><div><p class="card-category">DATA &amp; INTELLIGENT SYSTEMS</p><h3 id="data-title">Data Management</h3><p>A research-oriented space for data workflows, model evaluation and iterative feedback. Case-study content, methods and results will be added here.</p></div><a class="card-link" href="#data-detail">Project overview <span aria-hidden="true">↗</span></a></div>
+            <div class="project-detail" id="data-detail" tabindex="-1"><p>Case-study placeholder · content pending</p></div>
+          </article>
+          <article class="feature-card secondary-card" id="rover-manipulator" aria-labelledby="rover-title">
+            <div class="card-top"><span class="project-number">02</span><span class="project-label">RESEARCH PROJECT</span></div>
+            <div class="project-visual rover-visual real-visual">
+              <div class="asset-strip"><span>COMPENSATION ANALYSIS</span><a href="assets/rover-compensation-analysis.webp" target="_blank" rel="noopener" aria-label="Open full-size rover compensation analysis in a new tab">Full image &#8599;</a></div>
+              <img src="assets/rover-compensation-analysis.webp" width="2400" height="913" loading="lazy" alt="Existing rover analysis figure comparing system reach, support polygon and centre-of-mass geometry before and after posture compensation for one slope configuration.">
+            </div>
+            <div class="card-copy"><div><p class="card-category">ROBOTICS RESEARCH</p><h3 id="rover-title">Rover Manipulator</h3><p>A placeholder for system configuration, reachability and stability analysis.</p></div><a class="card-link" href="#rover-detail">Project overview <span aria-hidden="true">↗</span></a></div>
+            <div class="project-detail" id="rover-detail" tabindex="-1"><p>Case-study placeholder · content pending</p></div>
+          </article>
+        </div>
+        <div class="more-heading"><h3>More work</h3><span>ADDITIONAL AREAS / 03</span></div>
+        <div class="more-grid">
+          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39L17 9h14l10 30M24 13v6m0 5v6m0 5v4M9 30h30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="19" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/></svg><span>01 / AREA</span></div><h4>Autonomous Driving</h4><p>Selected engineering and systems work. Details pending.</p></article>
+          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 11l12 13-12 13m12-13 12-13M24 24l12 13" stroke="currentColor" stroke-width="1.8" fill="none"/><g fill="#e7f6f6" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="4"/><circle cx="12" cy="37" r="4"/><circle cx="24" cy="24" r="5"/><circle cx="36" cy="11" r="4"/><circle cx="36" cy="37" r="4"/></g></svg><span>02 / AREA</span></div><h4>Machine Learning</h4><p>Experiments, analysis and model development. Details pending.</p></article>
+          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 39h32M18 38V28l-5-13 17-6 8 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none"/><circle cx="13" cy="15" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="9" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><path d="M35 23l4-5 5 4" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>03 / AREA</span></div><h4>Robotics</h4><p>Modelling, control and autonomous systems. Details pending.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="experience wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow"><span class="indicator"></span>03 / BACKGROUND</p><h2 id="experience-title">Experience<span>.</span></h2></div><p>A concise view of professional and research experience. Entries will be finalised later.</p></div>
+      <div class="experience-list">
+        <div class="experience-row"><span class="row-index">01</span><h3>Professional experience</h3><p>Role, organisation and responsibilities to be confirmed.</p><span class="pending">PLACEHOLDER</span></div>
+        <div class="experience-row"><span class="row-index">02</span><h3>Research &amp; education</h3><p>Programme, research topics and selected evidence to be added.</p><span class="pending">PLACEHOLDER</span></div>
+      </div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner"><div><p class="eyebrow"><span class="indicator"></span>04 / CONTACT</p><h2 id="contact-title">Get in touch<span>.</span></h2><p>Contact details will be provided when the portfolio is finalised.</p></div><a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Longlong Wang<span class="brand-dot">.</span></span><span>Homepage prototype · placeholder content</span></div></footer>
+</body>
+</html>
