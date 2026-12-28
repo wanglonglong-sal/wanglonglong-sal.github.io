@@ -16,7 +16,7 @@
       <a class="brand" href="#home" aria-label="Longlong Wang, home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Longlong Wang<span class="brand-dot">.</span></a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span>Menu</span><span aria-hidden="true" class="menu-icon"></span></button>
       <nav id="site-nav" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <a href="#home">Home</a><a href="#work">Work</a><a href="#repositories">Code</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -26,10 +26,10 @@
         <p class="eyebrow"><span class="indicator"></span>INDEPENDENT PORTFOLIO</p>
         <h1 id="hero-title">Longlong<br>Wang<span>.</span></h1>
         <p class="hero-subtitle">Autonomous systems.<br>Data-driven engineering.</p>
-        <p class="hero-description">A space for selected work across data management, intelligent systems and robotics research. Project descriptions and evidence will be added in later iterations.</p>
+        <p class="hero-description">Selected work across data management, autonomous systems and robotics research, with direct links to public code and project documentation.</p>
         <div class="hero-actions">
           <a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
-          <a class="button text-button" href="#experience">View experience <span aria-hidden="true">→</span></a>
+          <a class="button text-button" href="#repositories">Browse public projects <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-index"><span>01 / PORTFOLIO OVERVIEW</span><span class="index-line"></span></div>
       </div>
@@ -43,7 +43,7 @@
     </section>
     <section class="work-section" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow"><span class="indicator"></span>02 / SELECTED WORK</p><h2 id="work-title">Featured projects<span>.</span></h2></div><p>Two research-led projects.<br>More detailed case studies to follow.</p></div>
+        <div class="section-heading"><div><p class="eyebrow"><span class="indicator"></span>02 / SELECTED WORK</p><h2 id="work-title">Featured projects<span>.</span></h2></div><p>Research highlights and public engineering projects.</p></div>
         <div class="featured-grid">
           <article class="feature-card primary-card" id="data-management" aria-labelledby="data-title">
             <div class="card-top"><span class="project-number">01</span><span class="project-label"><span></span> FEATURED PROJECT</span></div>
@@ -51,8 +51,8 @@
               <div class="asset-strip"><span>24-HOUR DATA PIPELINE</span><a href="assets/data-pipeline-monitor.webp" target="_blank" rel="noopener" aria-label="Open full-size Pipeline Monitor screenshot in a new tab">Full image &#8599;</a></div>
               <img src="assets/data-pipeline-monitor.webp" width="1920" height="911" loading="lazy" alt="Project Pipeline Monitor screenshot from the IRP poster, showing collection, clip cutting, validation, refinement, semantic labelling and VLM review stages with pipeline counts from that snapshot.">
             </div>
-            <div class="card-copy"><div><p class="card-category">DATA &amp; INTELLIGENT SYSTEMS</p><h3 id="data-title">Data Management</h3><p>A research-oriented space for data workflows, model evaluation and iterative feedback. Case-study content, methods and results will be added here.</p></div><a class="card-link" href="#data-detail">Project overview <span aria-hidden="true">↗</span></a></div>
-            <div class="project-detail" id="data-detail" tabindex="-1"><p>Case-study placeholder · content pending</p></div>
+            <div class="card-copy"><div><p class="card-category">DATA &amp; INTELLIGENT SYSTEMS</p><h3 id="data-title">Data Management</h3><p>A research prototype for structuring driving data, constructing training datasets and using evaluation feedback to improve the data workflow.</p></div><a class="card-link" href="#data-detail">Project overview <span aria-hidden="true">↗</span></a></div>
+            <div class="project-detail" id="data-detail" tabindex="-1"><p>Research case study · further details to follow</p></div>
           </article>
           <article class="feature-card secondary-card" id="rover-manipulator" aria-labelledby="rover-title">
             <div class="card-top"><span class="project-number">02</span><span class="project-label">RESEARCH PROJECT</span></div>
@@ -60,16 +60,18 @@
               <div class="asset-strip"><span>COMPENSATION ANALYSIS</span><a href="assets/rover-compensation-analysis.webp" target="_blank" rel="noopener" aria-label="Open full-size rover compensation analysis in a new tab">Full image &#8599;</a></div>
               <img src="assets/rover-compensation-analysis.webp" width="2400" height="913" loading="lazy" alt="Existing rover analysis figure comparing system reach, support polygon and centre-of-mass geometry before and after posture compensation for one slope configuration.">
             </div>
-            <div class="card-copy"><div><p class="card-category">ROBOTICS RESEARCH</p><h3 id="rover-title">Rover Manipulator</h3><p>A placeholder for system configuration, reachability and stability analysis.</p></div><a class="card-link" href="#rover-detail">Project overview <span aria-hidden="true">↗</span></a></div>
-            <div class="project-detail" id="rover-detail" tabindex="-1"><p>Case-study placeholder · content pending</p></div>
+            <div class="card-copy"><div><p class="card-category">ROBOTICS RESEARCH</p><h3 id="rover-title">Rover Manipulator</h3><p>MATLAB evaluation pipeline and Python results browser for rover–manipulator reachability and stability.</p></div><a class="card-link repo-cta" href="https://github.com/wanglonglong-sal/rover_arm_evaluation" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a></div>
+            <div class="project-detail" id="rover-detail" tabindex="-1"><p>MATLAB · Python · Flask · SQLite</p></div>
           </article>
         </div>
-        <div class="more-heading"><h3>More work</h3><span>ADDITIONAL AREAS / 03</span></div>
-        <div class="more-grid">
-          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39L17 9h14l10 30M24 13v6m0 5v6m0 5v4M9 30h30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="19" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/></svg><span>01 / AREA</span></div><h4>Autonomous Driving</h4><p>Selected engineering and systems work. Details pending.</p></article>
-          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 11l12 13-12 13m12-13 12-13M24 24l12 13" stroke="currentColor" stroke-width="1.8" fill="none"/><g fill="#e7f6f6" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="4"/><circle cx="12" cy="37" r="4"/><circle cx="24" cy="24" r="5"/><circle cx="36" cy="11" r="4"/><circle cx="36" cy="37" r="4"/></g></svg><span>02 / AREA</span></div><h4>Machine Learning</h4><p>Experiments, analysis and model development. Details pending.</p></article>
-          <article class="small-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 39h32M18 38V28l-5-13 17-6 8 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none"/><circle cx="13" cy="15" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="9" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><path d="M35 23l4-5 5 4" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>03 / AREA</span></div><h4>Robotics</h4><p>Modelling, control and autonomous systems. Details pending.</p></article>
-        </div>
+        <section class="repositories" id="repositories" aria-labelledby="repositories-title">
+          <div class="more-heading"><div><p class="eyebrow">PUBLIC CODE &amp; DOCUMENTATION</p><h3 id="repositories-title">More projects</h3></div><a class="all-repos" href="https://github.com/wanglonglong-sal?tab=repositories" target="_blank" rel="noopener">All repositories <span aria-hidden="true">↗</span></a></div>
+          <div class="more-grid">
+          <article class="small-card repo-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39L17 9h14l10 30M24 13v6m0 5v6m0 5v4M9 30h30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="19" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/></svg><span>01 / AREA</span></div><h4>Autonomy &amp; Perception</h4><p>Localization, planning and perception modules.</p><ul class="repo-list"><li><a class="repo-link" href="https://github.com/wanglonglong-sal/autonomous-navigation-matlab" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">Autonomous Navigation</span><span class="repo-stack">MATLAB · EKF, SLAM, RRT, Dubins</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li><li><a class="repo-link" href="https://github.com/wanglonglong-sal/ros2_detect_image_yolov5" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">ROS 2 Object Detection</span><span class="repo-stack">ROS 2 · YOLOv5 · camera pipeline</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li></ul></article>
+          <article class="small-card repo-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 11l12 13-12 13m12-13 12-13M24 24l12 13" stroke="currentColor" stroke-width="1.8" fill="none"/><g fill="#e7f6f6" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="4"/><circle cx="12" cy="37" r="4"/><circle cx="24" cy="24" r="5"/><circle cx="36" cy="11" r="4"/><circle cx="36" cy="37" r="4"/></g></svg><span>02 / AREA</span></div><h4>Machine Learning</h4><p>Reproducible learning experiments and analysis.</p><ul class="repo-list"><li><a class="repo-link" href="https://github.com/wanglonglong-sal/machine_learning_assessment" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">Robot Failure Classification</span><span class="repo-stack">Python · scikit-learn · UCI LP1–LP5</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li><li><a class="repo-link" href="https://github.com/wanglonglong-sal/reinforcement_DQN" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">Grid World Reinforcement Learning</span><span class="repo-stack">PyTorch · DQN / Double DQN</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li><li><a class="repo-link repo-support" href="https://github.com/wanglonglong-sal/reinforcement_loving" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">RL Experiment Workspace</span><span class="repo-stack">Related setup and experiment code</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li></ul></article>
+          <article class="small-card repo-card"><div class="small-top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 39h32M18 38V28l-5-13 17-6 8 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none"/><circle cx="13" cy="15" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="9" r="4" fill="#e7f6f6" stroke="currentColor" stroke-width="2"/><path d="M35 23l4-5 5 4" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>03 / AREA</span></div><h4>Robotics &amp; Vision</h4><p>Robot motion, control and visual measurement.</p><ul class="repo-list"><li><a class="repo-link" href="https://github.com/wanglonglong-sal/matlab_control_assessment" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">UR3 / UR10e Trajectory Planning</span><span class="repo-stack">MATLAB · IK · tracking control</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li><li><a class="repo-link" href="https://github.com/wanglonglong-sal/opencv_lab_practice" target="_blank" rel="noopener"><span class="repo-text"><span class="repo-title">Machine Vision Metrology</span><span class="repo-stack">C++ · OpenCV · ArUco</span></span><span class="repo-arrow" aria-hidden="true">↗</span></a></li></ul></article>
+          </div>
+        </section>
       </div>
     </section>
     <section class="experience wrap" id="experience" aria-labelledby="experience-title">
@@ -83,6 +85,6 @@
       <div class="wrap contact-inner"><div><p class="eyebrow"><span class="indicator"></span>04 / CONTACT</p><h2 id="contact-title">Get in touch<span>.</span></h2><p>Contact details will be provided when the portfolio is finalised.</p></div><a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a></div>
     </section>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><span>Longlong Wang<span class="brand-dot">.</span></span><span>Homepage prototype · placeholder content</span></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Longlong Wang<span class="brand-dot">.</span></span><span class="footer-links"><a href="https://github.com/wanglonglong-sal" target="_blank" rel="noopener">GitHub profile <span aria-hidden="true">↗</span></a><a href="https://github.com/wanglonglong-sal/wanglonglong-sal.github.io" target="_blank" rel="noopener">Site source <span aria-hidden="true">↗</span></a></span></div></footer>
 </body>
 </html>
